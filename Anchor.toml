@@ -1,0 +1,30 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.devnet]
+carbonyield_core = "CYC1dRgRkF6kVRpHsB9aL3eYhGv6gJYZJrWqkxnvUNXa"
+yield_distributor = "YDi5tGN9wG5W4zo4n5PVrJxLkZuZ5Ld6Q2TchGkXc4Yp"
+dex = "DEX9k7gqVqLLrJ8RVj7nPqZuS1WjN2gK5pFrWcXh8YjB"
+
+[programs.localnet]
+carbonyield_core = "CYC1dRgRkF6kVRpHsB9aL3eYhGv6gJYZJrWqkxnvUNXa"
+yield_distributor = "YDi5tGN9wG5W4zo4n5PVrJxLkZuZ5Ld6Q2TchGkXc4Yp"
+dex = "DEX9k7gqVqLLrJ8RVj7nPqZuS1WjN2gK5pFrWcXh8YjB"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[workspace]
+members = [
+  "programs/carbonyield-core",
+  "programs/yield-distributor",
+  "programs/dex"
+]
